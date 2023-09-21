@@ -1,2 +1,3 @@
 # CS3110-Final-Project
-Ryan Wu [kreshank](https://github.com/kreshank)
+<p >Ryan Wu <a href="https://github.com/kreshank">kreshank</a> <br>
+<p >Leo Lu ll865@cornell.edu<br>
